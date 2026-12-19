@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mesh-sim"
+version = "1.0.0"
+description = "Wireless mesh-network simulator: log-distance path loss, ETX/Dijkstra vs flooding, node-failure resilience, CC2420 energy accounting"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26", "matplotlib>=3.6"]
+
+[project.scripts]
+mesh-sim = "mesh_sim.cli:main"
+
+[tool.setuptools]
+packages = ["mesh_sim"]
